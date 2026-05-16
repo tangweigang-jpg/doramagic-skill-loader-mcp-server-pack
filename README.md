@@ -15,7 +15,7 @@ Languages: English | [中文](./README.zh-CN.md)
 3. Verify behavior with `06_EVALS/smoke_check.md`, then recover with `03_PITFALL_LOG.md` if it fails.
 
 Quick links:
-[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md)
+[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md) · [Manual](./05_HUMAN_MANUAL.md)
 
 ---
 
@@ -43,6 +43,7 @@ Use this pack when you want an AI agent to safely discover, fetch, validate, and
 - `06_EVALS/failure_check.md` — "can the agent recover when the first install/verify path fails?"
 - `03_PITFALL_LOG.md` — 9 documented failure modes with recovery steps.
 - `04_BOUNDARY_RISK_CARD.md` — explicit permissions, hard boundaries, and stop conditions.
+- Human reference manual (`05_HUMAN_MANUAL.md`) — architecture, components, and failure taxonomy.
 - Source attribution and upstream links.
 
 ## AGENTS.md for Claude Code and AI Coding Agents
