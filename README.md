@@ -1,4 +1,4 @@
-# skill-loader-mcp-server Doramagic Pack
+# Skill Loader MCP Server AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -9,6 +9,8 @@ Pack version: `v1.0.0` · Last updated: `2026-05-14`
 Languages: English | [中文](./README.zh-CN.md)
 
 ## Copy / Run / Verify
+
+This is an independent AI context resource pack for goldzulu/skill-loader-mcp-server.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 1. Copy `AGENTS.md` or `CLAUDE.md` into your AI coding host.
 2. Run the first prompt in `01_PROMPT_PREVIEW.md`.
@@ -32,7 +34,8 @@ This pack exists so your agent can work with `skill-loader-mcp-server` safely: w
 
 ## When This Helps
 
-Use this pack when you want an AI agent to safely discover, fetch, validate, and convert Claude skills — with explicit checks at every boundary (search → fetch → validate → convert) before untrusted code reaches your agent context.
+Use this pack when you want an AI coding agent to understand the upstream project context, setup boundaries, common pitfalls, and verification steps before it edits files, installs dependencies, or claims the tool is ready.
+
 
 ## What You Get
 
