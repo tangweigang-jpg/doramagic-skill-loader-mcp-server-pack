@@ -2,22 +2,24 @@
 
 ## About
 
-Description: Doramagic capability pack for goldzulu/skill-loader-mcp-server — adds validation gates, boundary checks, recovery rules, and eval scenarios so AI coding agents can safely discover, fetch, validate, and convert Claude skills from skills.sh and GitHub.
+Description: Skill Loader MCP Server AI context pack for Claude Code, Codex, Cursor, and Aider: AGENTS.md, CLAUDE.md, prompts, evals, pitfalls, and verification notes for goldzulu/skill-loader-mcp-server.
 
-Homepage: https://doramagic.ai/projects/skill-loader-mcp-server/
+Homepage: https://doramagic.ai/zh/projects/skill-loader-mcp-server/
 
 Topics:
 
-- claude-skills
-- skill-discovery
-- skills-sh
+- skill-loader-mcp-server
+- ai-context-pack
+- ai-coding-agent
+- agents-md
+- claude-code
+- codex
+- cursor
+- agent-skills
+- claude
+- kiro
 - mcp
 - mcp-server
-- model-context-protocol
-- ai-agent-tooling
-- prompt-injection-defense
-- skill-conversion
-- steering-files
 
 ## Interaction Settings
 
@@ -34,7 +36,7 @@ Social preview: upload-ready asset available at `assets/social-preview.svg`; rec
 ## Metadata Rationale
 
 - Name keeps the `doramagic-{project-slug}-pack` pattern.
-- Description includes the upstream keyword, pack type (capability pack), concrete user outcome (validation gates + recovery rules + evals), and host/use artifact keywords (AI coding agents, Claude skills).
-- Topics focus on: upstream domain (claude-skills, skills-sh, skill-discovery, skill-conversion, steering-files), agent tooling (mcp, mcp-server, model-context-protocol, ai-agent-tooling), and safety (prompt-injection-defense).
-- `kiro` was removed from upstream topics as it is a brand name not relevant to discovery.
+- Description is unique per repository and frames the asset as a project-specific AI context pack, not a generic Doramagic backlink.
+- Topics combine upstream/project discovery terms with AI coding agent host terms.
+- Homepage points to the best currently available Doramagic project page for structured manual and SEO/GEO continuity.
 - Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signals.
