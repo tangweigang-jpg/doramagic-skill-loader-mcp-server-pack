@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 ## Copy / Run / Verify
 
-This is an independent AI context resource pack for goldzulu/skill-loader-mcp-server.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for goldzulu/skill-loader-mcp-server: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 1. Copy `AGENTS.md` or `CLAUDE.md` into your AI coding host.
 2. Run the first prompt in `01_PROMPT_PREVIEW.md`.
